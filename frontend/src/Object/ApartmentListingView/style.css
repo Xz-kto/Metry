@@ -1,0 +1,154 @@
+.apartment-listing-card-7 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.property-card3-7 {
+  width: 900px;
+  flex-shrink: 0;
+}
+.cover-image-container-7 {
+  display: block;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.image-gallery-row-7 {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-top: 10px;
+  padding-bottom: 5px;
+  scrollbar-width: thin;
+}
+.image-grid-item-7 {
+  width: 125px;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 5px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+.property-listing-card1-7 {
+  width: 350px;
+  margin-left: 32px;
+  padding-top: 32px;
+  flex-shrink: 0;
+}
+.property-card2-7 {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+}
+.apartment-details-text1-7 {
+  margin: 0;
+  font: 400 22px/36px 'Sen', sans-serif;
+  color: #6d6e76;
+}
+.apartment-details-7 {
+  padding-top: 8px;
+}
+.svg-container1-7 {
+  width: 18px;
+  height: 18px;
+  display: flex;
+}
+.rental-price-heading-text-style-7 {
+  margin: 10px 0 0;
+  font: 700 36px 'Sen', sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.user-info-container-7 {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+.profile-image-container-7 {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.author-info-container-7 {
+  margin-left: 15px;
+}
+.bold-header-text-style-7 {
+  margin: 0;
+  font: 700 28px 'Sen', sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+  opacity: 0.87;
+}
+.publication-info-7 {
+  margin: -4px 0 0;
+  font: 400 16px 'Inter', sans-serif;
+  color: #6d6e76;
+}
+.center-aligned-column-container-7 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  margin-top: 20px;
+}
+.rental-button-7 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 350px;
+  height: 56px;
+  font: 700 18px Sen, sans-serif;
+  color: white;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}
+.phone-number-button-7 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 350px;
+  height: 56px;
+  margin-top: 10px;
+  font: 700 18px Sen, sans-serif;
+  color: #ffd050;
+  cursor: pointer;
+  background: rgba(255, 208, 80, 0.2);
+  border: none;
+  border-radius: 5px;
+}
+.apartment-details-container-7 {
+  width: 845px;
+  margin: 64px auto 0;
+}
+.location-description-container-7 {
+  width: 100%;
+  margin-top: 16px;
+}
+.heading-primary-7 {
+  margin: 0;
+  font: 700 36px 'Sen', sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.description-container-7 {
+  box-sizing: border-box;
+  width: 100%;
+}
+.description-text-styles-7 {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  margin-top: 16px;
+  font: 400 16px/28px Inter, sans-serif;
+  color: #6d6e76;
+  text-align: left;
+}

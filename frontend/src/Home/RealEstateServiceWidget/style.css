@@ -1,0 +1,67 @@
+.realty-service-section {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: initial;
+  height: 550px;
+  background: url("/assets/image_a5670a66.jpeg") 50% / cover no-repeat;
+  border: none;
+}
+.property-search-widget {
+  box-sizing: border-box;
+  width: 1280px;
+  padding-top: 64px;
+  padding-bottom: 128px;
+}
+.fullwidth-container {
+  box-sizing: border-box;
+  width: 100%;
+}
+.hero-text-block {
+  padding: 0;
+  margin: 0;
+  font: 700 36px/48px Sen, sans-serif;
+  color: white;
+  text-align: left;
+  letter-spacing: -2px;
+}
+.call-to-action-btn {
+  box-sizing: border-box;
+  display: block;
+  width: 216px;
+  height: 56px;
+  margin-top: 90px;
+  font: 700 18px Sen, sans-serif;
+  color: #232536;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}
+.flex-row-search-bar {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: stretch;
+  justify-content: space-between;
+  width: 100%;
+  height: 56px;
+  margin-top: 64px;
+}
+.search-button-style {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 200px;
+  height: 56px;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}

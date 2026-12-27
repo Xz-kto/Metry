@@ -1,0 +1,14 @@
+.reservation-details-container-5 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.reservation-confirmation-section-5 {
+  box-sizing: border-box;
+  width: 770px;
+  padding-top: 64px;
+  padding-bottom: 128px;
+}

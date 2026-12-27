@@ -1,0 +1,73 @@
+.guest-selection-container {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.guest-selection-title {
+  flex: 0 0 auto;
+  align-self: center;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.guest-selection-container1 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: 48px;
+}
+.rental-card {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 296px;
+  background: #f4f4f4;
+  border-radius: 5px;
+  height: 324px;
+}
+.flex-column-container2 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 8px 8px 154px;
+  border: none;
+  border-radius: 5px;
+}
+.svg-container1 {
+  display: flex;
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+}
+.rental-info-container {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 28px 36px;
+}
+.rental-price-heading {
+  padding: 0;
+  margin: 0;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.fullwidth-container {
+  box-sizing: border-box;
+  width: 100%;
+}
+.property-listing-card {
+  padding: 0;
+  margin: 0;
+  font: 400 14px Inter, sans-serif;
+  color: #6d6e76;
+}

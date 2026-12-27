@@ -1,0 +1,49 @@
+.apartment-listing-container-6 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 64px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.property-link-wrapper-6 {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  width: 1148px;
+  height: 318px;
+}
+.navigation-controls-container-6 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  align-self: center;
+  justify-content: flex-start;
+}
+.back-button-label-6 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 24px Sen, sans-serif;
+  color: #6d6e76;
+}
+.next-button-text-style-6 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-left: 14px;
+  font: 700 28px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.no-listings-message-6 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+  padding-top: 16px;
+}

@@ -1,0 +1,47 @@
+.payment-methods-container-5 {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 64px;
+}
+.confirmation-title-5 {
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.vertical-centered-column-5  {
+  box-sizing: border-box;
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  margin-top: 32px;
+}
+.auto-flex-container-5 {
+  flex: 0 0 auto;
+}
+.flex-container-with-text-5 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  height: 76px;
+  padding-left: 24px;
+  font: 400 16px Inter, sans-serif;
+  color: #232536;
+  border: 1px solid rgba(109, 110, 118, 0.5);
+  border-radius: 5px;
+}
+.transparent-input-style-5 {
+  box-sizing: border-box;
+  width: 100%;
+  font: 400 16px Inter, sans-serif;
+  background: transparent;
+  border: none;
+  outline: none;
+}

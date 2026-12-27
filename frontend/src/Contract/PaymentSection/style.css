@@ -1,0 +1,51 @@
+.payment-methods-container-5 {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 64px;
+}
+.confirmation-payment-section-5 {
+  box-sizing: border-box;
+  width: 100%;
+}
+.confirmation-title-5 {
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.cost-periods-container-5 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 24px;
+  margin-top: 32px;
+  border: 1px solid rgba(109, 110, 118, 0.5);
+  border-radius: 5px;
+}
+.cost-summary-heading-5 {
+  flex: 1 1 auto;
+  align-self: stretch;
+  padding: 0;
+  margin: 0;
+  font: 700 24px/28px Sen, sans-serif;
+  color: #232536;
+  text-align: center;
+}
+.payment-button-5 {
+  box-sizing: border-box;
+  display: block;
+  width: 768px;
+  height: 64px;
+  margin-top: 64px;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}

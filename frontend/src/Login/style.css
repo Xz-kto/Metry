@@ -1,0 +1,115 @@
+.login-section-4 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.auth-container-4 {
+  box-sizing: border-box;
+  width: 768px;
+  padding-top: 64px;
+  padding-bottom: 128px;
+}
+.full-width-container-4 {
+  box-sizing: border-box;
+  width: 100%;
+}
+.login-heading-4 {
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.registration-title-4 {
+  padding: 0;
+  margin: 0;
+  font: 400 22px Sen, sans-serif;
+  color: #592ea9;
+}
+.login-form-container-4 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  margin-top: 64px;
+}
+.password-section-4 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+.text-wrapper-4 {
+  flex: 0 0 auto;
+}
+.flex-row-container-4 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  height: 76px;
+  padding-left: 24px;
+  font: 400 16px Inter, sans-serif;
+  color: #232536;
+  border: 1px solid rgba(109, 110, 118, 0.5);
+  border-radius: 5px;
+}
+.transparent-input-style-4 {
+  box-sizing: border-box;
+  width: 100%;
+  font: 400 16px Inter, sans-serif;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+.password-input-wrapper-4 {
+  position: relative;
+  display: flex;
+  width: 100%;
+  margin-top: 16px;
+}
+.flex-row-container-password-4 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  height: 76px;
+  padding-left: 24px;
+  font: 400 16px Inter, sans-serif;
+  color: #232536;
+  border: 1px solid rgba(109, 110, 118, 0.5);
+  border-radius: 5px;
+}
+.password-icon-inside-input-4 {
+  position: absolute;
+  right: 36px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: auto;
+}
+.login-button-4 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 768px;
+  height: 64px;
+  margin-top: 16px;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}

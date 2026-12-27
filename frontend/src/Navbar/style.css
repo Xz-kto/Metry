@@ -1,0 +1,78 @@
+.main-content-container3 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  background: #232536;
+}
+.header-section {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  width: 1280px;
+  height: 80px;
+}
+.content-section-with-links {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: flex-start;
+  align-items: center;
+}
+.majestic-heading {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 28px Sen, sans-serif;
+  color: white;
+  letter-spacing: -1px;
+}
+.city-location-container {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  margin-left: 32px;
+}
+.brand-text {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 400 16px Inter, sans-serif;
+  color: white;
+}
+.svg-container {
+  display: flex;
+  flex: 0 0 auto;
+  width: 12px;
+  height: 12px;
+  margin-left: 7px;
+}
+.navigation-bar {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  gap: 32px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.personal-account-button {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 260px;
+  height: 56px;
+  font: 700 18px Sen, sans-serif;
+  color: #232536;
+  cursor: pointer;
+  background: white;
+  border: none;
+  border-radius: 5px;
+}

@@ -1,0 +1,88 @@
+.personal-documents-section-8 {
+  box-sizing: border-box;
+  width: 100%;
+}
+.passport-title-text-style-8 {
+  padding: 0;
+  margin: 0;
+  font: 700 28px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.personal-data-section-8 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 40px;
+}
+.personal-data-container-8 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  padding: 50px 5.5px 32px 5.5px;
+  border: 1px solid #6d6e76;
+  border-radius: 5px;
+  height: 300px;
+  width: 240px;
+}
+.profile-image-container-8 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 92px;
+  height: 92px;
+  border: none;
+  border-radius: 5px;
+  object-fit: cover;
+}
+.profile-image-container-8.uploaded {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 12px;
+}
+.personal-data-title-8 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-top: 7.25px;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+}
+.button-container-8 {
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  padding-right: 16px;
+  padding-left: 16px;
+  background: #ffd050;
+  border-radius: 5px;
+  margin-top: 12px;
+}
+.download-button-text-style-8 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+}
+.header-title-text-style-8 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-top: -7.25px;
+  margin-bottom: -12px;
+  font: 700 22px/32px Sen, sans-serif;
+  color: #232536;
+  text-align: center;
+}

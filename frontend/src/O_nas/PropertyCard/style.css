@@ -1,0 +1,27 @@
+.property-description-container2-1 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.property-description-container-1 {
+  box-sizing: border-box;
+  width: 100%;
+}
+.property-description-container1-1 {
+  box-sizing: border-box;
+  display: block;
+  width: 5px;
+  height: 5px;
+}
+.property-description-style-1 {
+  flex-basis: auto;
+  flex-grow: 0;
+  padding: 0;
+  margin: 0;
+  margin-left: 14px;
+  font: 700 24px Sen, sans-serif;
+  color: #4c4c4c;
+  white-space: pre-wrap;
+  opacity: 0.78;
+}

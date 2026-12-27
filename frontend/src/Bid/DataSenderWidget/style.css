@@ -1,0 +1,76 @@
+.details-container-8 {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 64px;
+}
+.personal-documents-section-8 {
+  box-sizing: border-box;
+  width: 100%;
+}
+.passport-title-text-style-8 {
+  padding: 0;
+  margin: 0;
+  font: 700 28px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.consent-text-container-8 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding-right: 32px;
+  padding-left: 32px;
+  margin-top: 32px;
+}
+.consent-checkbox-container-8 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(109, 110, 118, 0.5);
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.consent-text-display-style-8 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-left: 28px;
+  font: 400 16px Inter, sans-serif;
+  color: #232536;
+}
+.checkmark-8 {
+  font-size: 20px;
+  pointer-events: none;
+}
+.submit-button-container-8 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding-right: 24px;
+  margin-top: 64px;
+  background: #ffd050;
+  border-radius: 5px;
+}
+.center-aligned-submit-btn-8 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  height: 64px;
+}
+.download-button-text-style-8 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+}

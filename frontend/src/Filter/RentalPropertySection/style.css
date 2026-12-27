@@ -1,0 +1,151 @@
+.rental-card-container-6 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.rental-property-listing-container-6 {
+  box-sizing: border-box;
+  width: 1280px;
+}
+.apartment-heading-6 {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0;
+  padding-top: 64px;
+  padding-bottom: 32px;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+  border-bottom: 1px solid #6d6e76;
+}
+.rental-property-listing-layout-6 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  padding-top: 64px;
+  padding-bottom: 128px;
+}
+.apartment-listing-container1-6 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+.popular-searches-container-6 {
+  flex: 0 0 auto;
+  margin-top: 64px;
+}
+.highlighted-heading-6 {
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.featured-items-container-6 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  gap: 31.5px;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 48px;
+}
+.room-card-container-6 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 45px 33px;
+  border: 1px solid #6d6e76;
+  border-radius: 5px;
+  width: 296px;
+  height: 228px;
+}
+.room-thumbnail-image-6 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 90px;
+  height: 90px;
+  border: none;
+  border-radius: 5px;
+  object-fit: cover;
+}
+.bold-heading-6 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-top: 24px;
+  font: 700 28px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.rental-heading-text-style-6 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-top: 20px;
+  font: 700 24px/32px Sen, sans-serif;
+  color: #232536;
+  text-align: center;
+}
+.join-now-section-6 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 128px;
+}
+.join-us-section-6 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 420px;
+}
+.join-us-heading-6 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.property-description-text-6 {
+  flex: 0 0 auto;
+  align-self: stretch;
+  padding: 0;
+  margin: 0;
+  margin-right: 5px;
+  margin-left: 8px;
+  font: 400 16px/28px Inter, sans-serif;
+  color: #6d6e76;
+  text-align: center;
+}
+.join-button-style-6 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 336px;
+  height: 56px;
+  font: 700 18px Sen, sans-serif;
+  color: #232536;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}

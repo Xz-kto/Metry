@@ -1,0 +1,26 @@
+.rental-request-form-container-8 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.rental-request-form-container1-8 {
+  box-sizing: border-box;
+  width: 770px;
+  padding-top: 64px;
+  padding-bottom: 128px;
+}
+.rental-request-heading-text-style-8 {
+  padding: 0;
+  margin: 0;
+  font: 700 48px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.personal-details-form-8 {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 50px;
+}

@@ -1,0 +1,132 @@
+.profile-card1-9 {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    padding: 128px 0px 106px;
+    background: #f4f0f8;
+}
+.profile-card2-9 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 192px;
+    width: 1092px;
+}
+.profile-card-9 {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.profile-image-container-9 {
+  box-sizing: border-box;
+  display: block;
+  width: 252px;
+  height: 294px;
+  border: none;
+  object-fit: cover;
+}
+.user-info-card-9 {
+  flex: 0 0 auto;
+  margin-left: 34px;
+}
+.hero-text-heading-9 {
+  padding: 0;
+  margin: 0;
+  font: 700 48px/64px Sen, sans-serif;
+  color: #232536;
+  text-align: left;
+  letter-spacing: -2px;
+}
+.user-info-card1-9 {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 36px;
+}
+.contact-info-text-9 {
+  padding: 0;
+  margin: 0;
+  font: 400 18px/28px Sen, sans-serif;
+  color: #6d6e76;
+  text-align: left;
+}
+.purple-heading-9 {
+  padding: 0;
+  margin: 0;
+  margin-top: 18px;
+  font: 400 24px/28px Sen, sans-serif;
+  color: #592ea9;
+}
+.user-profile-header-text-style-9 {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  padding: 0;
+  padding-top: 16px;
+  margin: 0;
+  font: 400 22px Sen, sans-serif;
+  color: #592ea9;
+}
+.text-wrapper-9 {
+  flex: 0 0 auto;
+  margin-bottom: 16px;
+}
+.flex-row-with-text-9 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  height: 76px;
+  padding-left: 24px;
+  font: 400 16px Inter, sans-serif;
+  color: #232536;
+  border: 1px solid rgba(109, 110, 118, 0.5);
+  border-radius: 5px;
+}
+.transparent-input-style-9 {
+  box-sizing: border-box;
+  width: 100%;
+  font: 400 16px Inter, sans-serif;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+.publish-button-9 {
+  box-sizing: border-box;
+  display: block;
+  height: 76px;
+  margin-top: 64px;
+  width: 382px;
+  font: 700 24px Sen, sans-serif;
+  color: #232536;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}
+.edit-buttons-container-9 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: baseline;
+
+}
+.password-input-wrapper-9 {
+  position: relative;
+  display: flex;
+  width: 100%;
+  margin-bottom: 16px;
+}
+.password-icon-inside-input-9 {
+  position: absolute;
+  right: 36px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  pointer-events: auto;
+}

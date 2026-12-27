@@ -1,0 +1,29 @@
+.realty-service-info-container-1 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 16px;
+  align-items: stretch;
+  align-self: center;
+  justify-content: center;
+  width: 770px;
+  padding: 128px 0px;
+}
+.standout-heading-1 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 40px/48px Sen, sans-serif;
+  color: black;
+  text-align: left;
+  letter-spacing: -2px;
+}
+.metro-text-style-1 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 400 18px/28px Sen, sans-serif;
+  color: #4c4c4c;
+  text-align: left;
+}

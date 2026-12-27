@@ -1,0 +1,135 @@
+.booking-card-container-10 {
+    padding-top: 128px;
+    padding-bottom: 128px;
+    align-self: center;
+}
+.main-heading-style-10 {
+    padding: 0;
+    margin: 0;
+    font: 700 48px Sen, sans-serif;
+    color: #232536;
+    letter-spacing: -2px;
+    width: 1026px;
+}
+.single-booking-block-10 {
+    margin-top: 64px;
+}
+.property-card4-10 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+.property-card1-10 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 428px;
+}
+.image-container-styles-10 {
+  box-sizing: border-box;
+  display: block;
+  width: 412px;
+  height: 320px;
+  border: none;
+  border-radius: 5px;
+  object-fit: cover;
+}
+.property-card3-10 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
+  justify-content: center;
+  width: 598px;
+  padding: 56px 38px 56px;
+}
+.purple-heading-10 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 400 20px Sen, sans-serif;
+  color: #592ea9;
+}
+.rental-price-heading-10 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.location-description-text-style-10 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 400 18px/28px Sen, sans-serif;
+  color: #6d6e76;
+  text-align: left;
+}
+.details-owner-wrapper-10 {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: flex-start;
+    width: 100%;
+    padding-right: 26px;
+    padding-left: 26px;
+    margin-top: 64px;
+}
+.details-section-10 {
+  width: 45.25%;
+}
+.detail-title-bold-10 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 43.63%;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.reservation-section-10 {
+    margin-top: 16px;
+}
+.reservation-card-10 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  width: 43.72%;
+}
+.image-text-pair-10 {
+  box-sizing: border-box;
+  display: block;
+  width: 5px;
+  height: 5px;
+}
+.reservation-details-and-user-name-style-10 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-left: 10px;
+  font: 700 24px Sen, sans-serif;
+  color: #161722;
+  white-space: pre-wrap;
+  opacity: 0.78;
+}
+.owner-section-10 {
+  width: 54.75%;
+}
+.no-bookings-text-10 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+  padding-top: 16px;
+}

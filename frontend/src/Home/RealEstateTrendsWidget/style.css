@@ -1,0 +1,66 @@
+.popular-searches-container {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.highlighted-heading {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.featured-items-container {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 48px;
+}
+.card-container {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 40px 32px;
+  border: 1px solid #6d6e76;
+  border-radius: 5px;
+  width: 296px;
+  height: 228px;
+}
+.room-thumbnail-image {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 90px;
+  height: 90px;
+  border: none;
+  border-radius: 5px;
+  object-fit: cover;
+}
+.room-description-text-style {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-top: 24px;
+  font: 700 28px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.rental-heading {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-top: 20px;
+  font: 700 24px/32px Sen, sans-serif;
+  color: #232536;
+  text-align: center;
+}

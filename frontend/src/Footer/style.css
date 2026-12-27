@@ -1,0 +1,93 @@
+.main-content-container1 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  background: #232536;
+}
+.main-content-container2 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  width: 1280px;
+  padding-top: 64px;
+  padding-bottom: 56px;
+}
+.info-panel {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-title {
+  flex: 0 0 auto;
+  padding: 0;
+  padding-top: 5px;
+  margin: 0;
+  font: 700 28px Sen, sans-serif;
+  color: white;
+  letter-spacing: -1px;
+}
+.flex-container-start-aligned {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.brand-text {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 400 16px Inter, sans-serif;
+  color: white;
+}
+.about-us-announcement {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-left: 30px;
+  font: 400 16px Inter, sans-serif;
+  color: white;
+}
+.footer-section {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: 48px;
+}
+.company-info-container {
+  flex: 0 0 auto;
+}
+.footer-text-legal {
+  padding: 0;
+  margin: 0;
+  font: 400 16px Inter, sans-serif;
+  color: white;
+  opacity: 0.7;
+  padding-bottom: 10px;
+}
+.horizontal-icon-container {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.svg-container2 {
+  display: flex;
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  color: #6d6e76;
+}

@@ -1,0 +1,263 @@
+.booking-card-container-11 {
+    padding-top: 128px;
+    padding-bottom: 128px;
+    align-self: center;
+}
+.main-heading-style-11 {
+    padding: 0;
+    margin: 0;
+    font: 700 48px Sen, sans-serif;
+    color: #232536;
+    letter-spacing: -2px;
+    width: 1026px;
+}
+.single-booking-block-11 {
+    margin-top: 64px;
+}
+.property-card4-11 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+.property-card1-11 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 428px;
+}
+.image-container-styles-11 {
+  box-sizing: border-box;
+  display: block;
+  width: 412px;
+  height: 320px;
+  border: none;
+  border-radius: 5px;
+  object-fit: cover;
+}
+.property-card3-11 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
+  justify-content: center;
+  width: 598px;
+  padding-left: 38px;
+}
+.buttion-text-style-13 {
+  flex: 0 0 auto;
+  align-self: flex-end;
+  padding: 0;
+  padding-right: 10px;
+  padding-left: 10px;
+  margin: 0;
+  font: 400 22px Sen, sans-serif;
+  color: #232536;
+}
+.purple-heading-11 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 400 20px Sen, sans-serif;
+  color: #592ea9;
+}
+.rental-price-heading-11 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.location-description-text-style-11 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 400 18px/28px Sen, sans-serif;
+  color: #6d6e76;
+  text-align: left;
+}
+.details-owner-wrapper-12 {
+    box-sizing: border-box;
+    align-items: stretch;
+    width: 100%;
+    padding-right: 26px;
+    padding-left: 26px;
+    margin-top: 64px;
+}
+.details-owner-wrapper-11 {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: flex-start;
+    width: 100%;
+    padding-right: 26px;
+    padding-left: 26px;
+    margin-top: 64px;
+}
+.vertical-margin-top-12 {
+  display: flex;
+  margin-top: 16px;
+  gap: 32px;
+}
+.image-container-12 {
+  box-sizing: border-box;
+  display: block;
+  width: 300px;
+  height: 300px;
+}
+.details-section-11 {
+  width: 45.25%;
+}
+.detail-title-bold-11 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 43.63%;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+}
+.reservation-section-11 {
+    margin-top: 16px;
+}
+.reservation-card-11 {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  width: 43.72%;
+}
+.image-text-pair-11 {
+  box-sizing: border-box;
+  display: block;
+  width: 5px;
+  height: 5px;
+}
+.reservation-details-and-user-name-style-11 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-left: 10px;
+  font: 700 24px Sen, sans-serif;
+  color: #161722;
+  white-space: pre-wrap;
+  opacity: 0.78;
+}
+.rental-conditions-section-12 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 540px;
+}
+.vertical-button-group-12 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+}
+.approval-button-12 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 540px;
+  height: 56px;
+  font: 700 18px Sen, sans-serif;
+  color: white;
+  cursor: pointer;
+  background: #ffd050;
+  border: none;
+  border-radius: 5px;
+}
+.approval-button1-12 {
+  box-sizing: border-box;
+  display: block;
+  flex: 0 0 auto;
+  width: 540px;
+  height: 56px;
+  margin-top: 10px;
+  font: 700 18px Sen, sans-serif;
+  color: #ffd050;
+  cursor: pointer;
+  background: #fff6dc;
+  border: none;
+  border-radius: 5px;
+}
+.rental-comment-section-12 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  height: 112px;
+  padding: 24px;
+  margin-top: 10px;
+  border: 1px solid rgba(109, 110, 118, 0.5);
+  border-radius: 5px;
+}
+.rental-comment-reason-12 {
+  width: 100%;
+  height: 100%;
+  font-size: 16px;
+  resize: none;
+  border: none;
+}
+.rental-comment-reason-12:focus {
+  outline: none;
+}
+.status-info-bar-13 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: 16px;
+}
+.status-label-13 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 28px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.approval-status-text-style-13 {
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  margin-left: 16px;
+  font: 700 24px Sen, sans-serif;
+  color: #ffd050;
+  opacity: 0.78;
+}
+.owner-comment-text-style1-13 {
+  padding: 0;
+  margin: 0;
+  font: 700 28px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -1px;
+}
+.owner-comment-text-style-13 {
+  padding: 0;
+  margin: 0;
+  margin-top: 16px;
+  font: 400 18px Sen, sans-serif;
+  color: #6d6e76;
+}
+.no-bookings-text-11 {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+  font: 700 36px Sen, sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+  padding-top: 16px;
+}
