@@ -174,7 +174,10 @@ function ProfileCard() {
                     }}
                   />
                 </div>
-                <Button onClick={handleSaveProfile} className="publish-button-9">
+                <Button
+                  onClick={handleSaveProfile}
+                  className="publish-button-9"
+                >
                   Сохранить
                 </Button>
               </>
@@ -199,7 +202,9 @@ function ProfileCard() {
                     <br />
                     {email}
                   </p>
-                  <a href="#/Login" className="purple-heading-9">Войти</a>
+                  <a href="#/Login" className="purple-heading-9">
+                    Войти
+                  </a>
                 </div>
               </>
             )}
@@ -209,7 +214,9 @@ function ProfileCard() {
         <div className="edit-buttons-container-9">
           <span
             className="user-profile-header-text-style-9 edit-button-block"
-            onClick={() => setEditMode(editMode === "profile" ? null : "profile")}
+            onClick={() =>
+              setEditMode(editMode === "profile" ? null : "profile")
+            }
             style={{ cursor: "pointer" }}
           >
             {editMode === "profile" ? "Отмена" : "Редактировать"}
@@ -217,7 +224,9 @@ function ProfileCard() {
 
           <span
             className="user-profile-header-text-style-9 edit-button-block"
-            onClick={() => alert("Смена пароля недоступна без подключения к серверу.")}
+            onClick={() =>
+              alert("Смена пароля недоступна без подключения к серверу.")
+            }
             style={{ cursor: "pointer" }}
           >
             {editMode === "password" ? "Отмена" : "Изменить пароль"}

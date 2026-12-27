@@ -1,4 +1,4 @@
-import {cities,City,save} from "../site"
+import { cities, City, save } from "../site";
 import { useState, forwardRef } from "react";
 import { Select, Option } from "@mui/base";
 import { Button } from "@mui/base";
@@ -7,7 +7,8 @@ import SvgIcon1 from "./icons/SvgIcon1";
 import "./style.css";
 
 function UrbanPortal() {
-  const city=City(),setCity=city=>save({city})
+  const city = City(),
+    setCity = (city) => save({ city });
 
   return (
     <div className="main-content-container3">
@@ -54,7 +55,12 @@ function UrbanPortal() {
               </>
             )}
           >
-            {["Все города",...cities].map(c=><Option key={c} value={c}>{c}</Option>)}</Select>
+            {["Все города", ...cities].map((c) => (
+              <Option key={c} value={c}>
+                {c}
+              </Option>
+            ))}
+          </Select>
         </div>
         <div className="navigation-bar">
           <Link to="/O_nas">

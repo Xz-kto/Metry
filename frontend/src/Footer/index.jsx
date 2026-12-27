@@ -15,7 +15,9 @@ function MetroCorp() {
           </Link>
           <div className="flex-container-start-aligned">
             <Link to="/O_nas">
-              <p className="brand-text" style={{ cursor: 'pointer' }}>О нас</p>
+              <p className="brand-text" style={{ cursor: "pointer" }}>
+                О нас
+              </p>
             </Link>
             <Link to="/New">
               <p className="about-us-announcement">Разместить объявление</p>
@@ -25,7 +27,11 @@ function MetroCorp() {
         <div className="footer-section">
           <div className="company-info-container">
             <p className="footer-text-legal">© 2025, ООО «Метры»</p>
-            <p className="footer-text-legal"><Link style={{color:"inherit"}} to="/Credits">Авторы фотографий</Link></p>
+            <p className="footer-text-legal">
+              <Link style={{ color: "inherit" }} to="/Credits">
+                Авторы фотографий
+              </Link>
+            </p>
           </div>
           <div className="horizontal-icon-container">
             <SvgIcon1 className="svg-container2" />

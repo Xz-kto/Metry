@@ -35,7 +35,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
@@ -46,7 +48,9 @@
   margin: 0;
   margin-right: 5px;
   margin-left: 8px;
-  font: 400 16px/28px Inter, sans-serif;
+  font:
+    400 16px/28px Inter,
+    sans-serif;
   color: #6d6e76;
   text-align: center;
 }
@@ -56,7 +60,9 @@
   flex: 0 0 auto;
   width: 336px;
   height: 56px;
-  font: 700 18px Sen, sans-serif;
+  font:
+    700 18px Sen,
+    sans-serif;
   color: #232536;
   cursor: pointer;
   background: #ffd050;

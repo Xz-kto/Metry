@@ -25,7 +25,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 24px Sen, sans-serif;
+  font:
+    700 24px Sen,
+    sans-serif;
   color: #6d6e76;
 }
 .next-button-text-style-6 {
@@ -33,7 +35,9 @@
   padding: 0;
   margin: 0;
   margin-left: 14px;
-  font: 700 28px Sen, sans-serif;
+  font:
+    700 28px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -1px;
 }
@@ -42,7 +46,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
   padding-top: 16px;

@@ -14,7 +14,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 40px/48px Sen, sans-serif;
+  font:
+    700 40px/48px Sen,
+    sans-serif;
   color: black;
   text-align: left;
   letter-spacing: -2px;
@@ -23,7 +25,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 400 18px/28px Sen, sans-serif;
+  font:
+    400 18px/28px Sen,
+    sans-serif;
   color: #4c4c4c;
   text-align: left;
 }

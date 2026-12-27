@@ -1,4 +1,5 @@
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   width: 100%;
@@ -6,26 +7,32 @@ html, body {
   box-sizing: border-box;
   font-family: Inter, sans-serif;
 }
-a, .react-router-dom__link {
-    text-decoration: none;
+a,
+.react-router-dom__link {
+  text-decoration: none;
 }
 
 @media screen and (min-width: 1281px) and (max-width: 1288px) {
-  .main-content-container2, .header-section, .property-search-widget {
+  .main-content-container2,
+  .header-section,
+  .property-search-widget {
     padding-left: 8px;
     padding-right: 8px;
   }
 }
 
 @media screen and (min-width: 1024px) and (max-width: 1032px) {
-  .main-content-container2, .header-section, .property-search-widget {
+  .main-content-container2,
+  .header-section,
+  .property-search-widget {
     padding-left: 8px;
     padding-right: 8px;
   }
 }
 
 @media screen and (max-width: 1280px) {
-  .main-content-container2, .header-section {
+  .main-content-container2,
+  .header-section {
     width: 1024px;
   }
 
@@ -42,10 +49,11 @@ a, .react-router-dom__link {
     width: 512px;
   }
 
-  .guest-selection-container1, .featured-items-container {
+  .guest-selection-container1,
+  .featured-items-container {
     flex: 0 1;
     width: 624px;
-  } 
+  }
 
   .flex-row-search-bar {
     flex-direction: column;
@@ -80,7 +88,6 @@ a, .react-router-dom__link {
 }
 
 @media screen and (max-width: 768px) {
-
   .main-content-container2 {
     height: auto;
   }
@@ -103,7 +110,9 @@ a, .react-router-dom__link {
 
   .hero-text-block {
     text-align: center;
-    font: 700 30px / 48px Sen, sans-serif;
+    font:
+      700 30px / 48px Sen,
+      sans-serif;
     letter-spacing: 0;
   }
 
@@ -120,7 +129,8 @@ a, .react-router-dom__link {
     margin-left: 29px;
   }
 
-  .guest-selection-container1, .featured-items-container {
+  .guest-selection-container1,
+  .featured-items-container {
     flex-direction: column;
     width: 296px;
   }
@@ -139,25 +149,120 @@ a, .react-router-dom__link {
     width: 290px;
   }
 }
-[aria-pressed=true] svg path { fill:#dd4857 }
-[aria-pressed] svg,summary,.center-aligned-submit-btn-8,.rental-card-2,.apartment-card-2{cursor:pointer}
-.apartment-card-image-6, .cover-image-container-7, .image-grid-item-7,.property-card-img-9 { object-fit:cover }
-@media(max-width:1279px){
- #root :is(div,p,a,button,input,textarea,img,details):not(.leaflet-container *) {max-width:100%;box-sizing:border-box;min-width:0}
- #root>div:not(.main-content-container3,.main-content-container,.main-content-container1){padding-inline:14px}
- #root :is(.apartment-card-container-6,.apartment-listing-card-7,.location-description-container-7,.listings-container-7,.featured-items-container-6,.navigation-links-container-9,.user-profile-container-9,.property-listing-card-9,.personal-data-section-8,.property-card4-11,.property-type-selector-2,.announcement-options-container-2,.apartment-card-5,.payment-options-container-5,.profile-card-9,.property-card-1,.listing-card-9,.single-booking-block-10,.single-booking-block-11,.vertical-centered-layout-5,.auto-flex-container-2,.rental-conditions-section-12,.details-owner-wrapper-11) {flex-wrap:wrap;height:auto;justify-content:center;gap:16px}
- #root .image-gallery-row-7{max-width:none}
- #root .apartment-info-container-6{margin-inline:0}
- #root .apartment-card-container-6{padding:18px}
- #root .property-listing-card-7{height:auto}
- #root .apartment-card-image-6,#root .cover-image-container-7{height:auto;aspect-ratio:1.5}
- #root .join-us-section-6,#root .join-us-section1-7{height:auto;padding-inline:8px}
- #root p{overflow-wrap:anywhere}
+[aria-pressed="true"] svg path {
+  fill: #dd4857;
 }
-@media(max-width:768px){
- #root .navigation-bar,#root .header-section{width:100%}
- #root .apartment-listing-card-7,#root .property-card-1,#root .apartment-card-container-6,#root .user-profile-container-9{flex-direction:column;align-items:center}
- #root .apartment-details-section-6,#root .property-listing-card1-7,#root .profile-card2-9{margin:0;padding:8px;flex:auto;width:100%}
- #root .apartment-details-container-7{margin-top:32px}
- #root .info-panel,#root .flex-container-start-aligned{flex-wrap:wrap;justify-content:center}
+[aria-pressed] svg,
+summary,
+.center-aligned-submit-btn-8,
+.rental-card-2,
+.apartment-card-2 {
+  cursor: pointer;
+}
+.apartment-card-image-6,
+.cover-image-container-7,
+.image-grid-item-7,
+.property-card-img-9 {
+  object-fit: cover;
+}
+@media (max-width: 1279px) {
+  #root
+    :is(div, p, a, button, input, textarea, img, details):not(
+      .leaflet-container *
+    ) {
+    max-width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+  #root
+    > div:not(
+      .main-content-container3,
+      .main-content-container,
+      .main-content-container1
+    ) {
+    padding-inline: 14px;
+  }
+  #root
+    :is(
+      .apartment-card-container-6,
+      .location-description-container-7,
+      .featured-items-container-6,
+      .navigation-links-container-9,
+      .user-profile-container-9,
+      .property-listing-card-9,
+      .personal-data-section-8,
+      .property-card4-11,
+      .property-type-selector-2,
+      .announcement-options-container-2,
+      .apartment-card-5,
+      .payment-options-container-5,
+      .profile-card-9,
+      .property-card-1,
+      .listing-card-9,
+      .single-booking-block-10,
+      .single-booking-block-11,
+      .vertical-centered-layout-5,
+      .auto-flex-container-2,
+      .rental-conditions-section-12,
+      .details-owner-wrapper-11
+    ) {
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: center;
+    gap: 16px;
+  }
+  #root .image-gallery-row-7 {
+    max-width: none;
+  }
+  #root .apartment-info-container-6 {
+    margin-inline: 0;
+  }
+  #root .apartment-card-container-6 {
+    padding: 18px;
+  }
+  #root .property-listing-card-7 {
+    height: auto;
+  }
+  #root .apartment-card-image-6,
+  #root .cover-image-container-7 {
+    height: auto;
+    aspect-ratio: 1.5;
+  }
+  #root .join-us-section-6,
+  #root .join-us-section1-7 {
+    height: auto;
+    padding-inline: 8px;
+  }
+  #root p {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 768px) {
+  #root .navigation-bar,
+  #root .header-section {
+    width: 100%;
+  }
+  #root .apartment-listing-card-7,
+  #root .property-card-1,
+  #root .apartment-card-container-6,
+  #root .user-profile-container-9 {
+    flex-direction: column;
+    align-items: center;
+  }
+  #root .apartment-details-section-6,
+  #root .property-listing-card1-7,
+  #root .profile-card2-9 {
+    margin: 0;
+    padding: 8px;
+    flex: auto;
+    width: 100%;
+  }
+  #root .apartment-details-container-7 {
+    margin-top: 32px;
+  }
+  #root .info-panel,
+  #root .flex-container-start-aligned {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }

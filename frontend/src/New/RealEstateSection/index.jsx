@@ -1,11 +1,14 @@
 import "./style.css";
 
-function RealEstateSection({ onSelectType,kind }) {
+function RealEstateSection({ onSelectType, kind }) {
   return (
     <div className="real-estate-type-selector-2">
       <p className="announcement-title-text-style-2">Тип недвижимости</p>
       <div className="property-type-selector-2">
-        <div onClick={()=>onSelectType("apartment")} style={{outline:kind==="apartment"?"2px solid #ffd050":""}}>
+        <div
+          onClick={() => onSelectType("apartment")}
+          style={{ outline: kind === "apartment" ? "2px solid #ffd050" : "" }}
+        >
           <div className="apartment-card-2">
             <img
               src="./assets/image_cb29d078.png"
@@ -16,7 +19,10 @@ function RealEstateSection({ onSelectType,kind }) {
           </div>
         </div>
 
-        <div onClick={()=>onSelectType("room")} style={{outline:kind==="room"?"2px solid #ffd050":""}}>
+        <div
+          onClick={() => onSelectType("room")}
+          style={{ outline: kind === "room" ? "2px solid #ffd050" : "" }}
+        >
           <div className="apartment-card-2">
             <img
               src="./assets/image_d19520d7.png"
@@ -27,7 +33,10 @@ function RealEstateSection({ onSelectType,kind }) {
           </div>
         </div>
 
-        <div onClick={()=>onSelectType("house")} style={{outline:kind==="house"?"2px solid #ffd050":""}}>
+        <div
+          onClick={() => onSelectType("house")}
+          style={{ outline: kind === "house" ? "2px solid #ffd050" : "" }}
+        >
           <div className="apartment-card-2">
             <img
               src="./assets/image_7ec52c18.png"

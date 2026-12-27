@@ -13,10 +13,15 @@ function PropertyJoinSection() {
         <div className="popular-searches-container">
           <div className="join-us-section">
             <p className="highlighted-heading">Присоединяйтесь к нам</p>
-            <p className="property-description-text-style">Чтобы иметь доступ к прозрачному и безопасному функционалу для аренды с сдачи недвижимости</p>
-            {/* Button Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
+            <p className="property-description-text-style">
+              Чтобы иметь доступ к прозрачному и безопасному функционалу для
+              аренды с сдачи недвижимости
+            </p>
+
             <Link to="/Registration">
-              <Button className="join-button-style">Присоединяйтесь сейчас</Button>
+              <Button className="join-button-style">
+                Присоединяйтесь сейчас
+              </Button>
             </Link>
           </div>
         </div>

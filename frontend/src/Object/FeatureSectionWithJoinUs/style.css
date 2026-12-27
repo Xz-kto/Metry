@@ -7,12 +7,14 @@
   justify-content: flex-start;
 }
 .rental-listing-card-7 {
+  width: min(1280px, 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
 }
 .property-card-view-7 {
+  width: min(1280px, 100%);
   box-sizing: border-box;
   flex: 0 0 auto;
   padding-top: 64px;
@@ -34,7 +36,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
@@ -45,7 +49,9 @@
   margin: 0;
   margin-right: 5px;
   margin-left: 8px;
-  font: 400 16px/28px Inter, sans-serif;
+  font:
+    400 16px/28px Inter,
+    sans-serif;
   color: #6d6e76;
   text-align: center;
 }
@@ -55,10 +61,18 @@
   flex: 0 0 auto;
   width: 336px;
   height: 56px;
-  font: 700 18px Sen, sans-serif;
+  font:
+    700 18px Sen,
+    sans-serif;
   color: #232536;
   cursor: pointer;
   background: #ffd050;
   border: none;
   border-radius: 5px;
+}
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .rental-listing-card-7 {width: min(1024px, 100%);}
+}
+@media (min-width: 961px) and (max-width: 1024px) {
+  .rental-listing-card-7 {width: min(860px, 100%);}
 }

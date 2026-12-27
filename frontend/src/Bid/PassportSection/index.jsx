@@ -55,7 +55,7 @@ function PassportSection() {
       reader.readAsDataURL(file);
     }
   };
-  
+
   return (
     <div className="personal-documents-section-8">
       <p className="passport-title-text-style-8">Паспорт</p>
@@ -67,10 +67,17 @@ function PassportSection() {
             className={`profile-image-container-8 ${uploadedImage ? "uploaded" : ""}`}
           />
           <p className="personal-data-title-8">Личные данные</p>
-          <div className="button-container-8" onClick={()=>alert("Загрузка документов недоступна. Не прикрепляйте паспорт.")} style={{ cursor: "pointer" }}>
+          <div
+            className="button-container-8"
+            onClick={() =>
+              alert("Загрузка документов недоступна. Не прикрепляйте паспорт.")
+            }
+            style={{ cursor: "pointer" }}
+          >
             <p className="download-button-text-style-8">Загрузить</p>
           </div>
-          <input disabled
+          <input
+            disabled
             type="file"
             accept="image/*"
             ref={fileInputRef}
@@ -89,10 +96,17 @@ function PassportSection() {
             Разворот с <br />
             пропиской
           </p>
-          <div className="button-container-8" onClick={()=>alert("Загрузка документов недоступна. Не прикрепляйте паспорт.")} style={{ cursor: "pointer" }}>
+          <div
+            className="button-container-8"
+            onClick={() =>
+              alert("Загрузка документов недоступна. Не прикрепляйте паспорт.")
+            }
+            style={{ cursor: "pointer" }}
+          >
             <p className="download-button-text-style-8">Загрузить</p>
           </div>
-          <input disabled
+          <input
+            disabled
             type="file"
             accept="image/*"
             ref={fileInputRef_1}
@@ -108,10 +122,17 @@ function PassportSection() {
             className={`profile-image-container-8 ${uploadedImage_2 ? "uploaded" : ""}`}
           />
           <p className="personal-data-title-8">Фото с паспортом</p>
-          <div className="button-container-8" onClick={()=>alert("Загрузка документов недоступна. Не прикрепляйте паспорт.")} style={{ cursor: "pointer" }}>
+          <div
+            className="button-container-8"
+            onClick={() =>
+              alert("Загрузка документов недоступна. Не прикрепляйте паспорт.")
+            }
+            style={{ cursor: "pointer" }}
+          >
             <p className="download-button-text-style-8">Загрузить</p>
           </div>
-          <input disabled
+          <input
+            disabled
             type="file"
             accept="image/*"
             ref={fileInputRef_2}

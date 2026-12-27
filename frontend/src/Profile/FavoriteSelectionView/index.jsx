@@ -1,9 +1,9 @@
-import {find,card,Heart,useStateData} from "../../site"
-import SvgIcon from "../../SvgIcon";
-import {Link} from "react-router-dom"
+import { find, card, Heart, useStateData } from "../../site";
+
+import { Link } from "react-router-dom";
 import "./style.css";
 
-function FeaturedCard({ id,image, title, price, description }) {
+function FeaturedCard({ id, image, title, price, description }) {
   return (
     <div className="listing-card-9">
       <img src={image} className="property-card-img-9" alt={title} />
@@ -17,7 +17,12 @@ function FeaturedCard({ id,image, title, price, description }) {
   );
 }
 
-function FavoriteSelectionView() {const {saved}=useStateData(),realEstateData1=saved.map(id=>find(id)).filter(Boolean).map(card)
+function FavoriteSelectionView() {
+  const { saved } = useStateData(),
+    realEstateData1 = saved
+      .map((id) => find(id))
+      .filter(Boolean)
+      .map(card);
   return (
     <div className="favorite-listing-container-favorites-9">
       <div className="featured-listing-container-favorites-9">
@@ -25,7 +30,9 @@ function FavoriteSelectionView() {const {saved}=useStateData(),realEstateData1=s
         <div className="property-listing-card-9">
           {realEstateData1 && realEstateData1.length > 0 ? (
             realEstateData1.map((property, index) => (
-              <Link key={index} to={"/Object?id="+property.id}><FeaturedCard {...property}/></Link>
+              <Link key={index} to={"/Object?id=" + property.id}>
+                <FeaturedCard {...property} />
+              </Link>
             ))
           ) : (
             <p className="no-favorites-text-9">Нет избранных объявлений</p>

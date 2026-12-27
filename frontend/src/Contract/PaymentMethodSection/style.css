@@ -1,15 +1,3 @@
-.payment-methods-container-5 {
-  box-sizing: border-box;
-  width: 100%;
-  margin-top: 64px;
-}
-.confirmation-title-5 {
-  padding: 0;
-  margin: 0;
-  font: 700 36px Sen, sans-serif;
-  color: #232536;
-  letter-spacing: -2px;
-}
 .payment-options-container-5 {
   box-sizing: border-box;
   display: flex;
@@ -53,7 +41,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 28px Sen, sans-serif;
+  font:
+    700 28px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -1px;
 }
@@ -62,7 +52,9 @@
   padding: 0;
   margin: 0;
   margin-top: -5px;
-  font: 400 16px Inter, sans-serif;
+  font:
+    400 16px Inter,
+    sans-serif;
   color: #232536;
   opacity: 0.6;
   padding-top: 5px;

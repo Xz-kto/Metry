@@ -5,7 +5,9 @@
 .apartment-description-style-6 {
   padding: 0;
   margin: 0;
-  font: 400 20px Sen, sans-serif;
+  font:
+    400 20px Sen,
+    sans-serif;
   color: #592ea9;
   white-space: pre-wrap;
 }
@@ -13,7 +15,9 @@
   padding: 0;
   margin: 0;
   margin-top: 12px;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
   white-space: pre-wrap;
@@ -22,7 +26,9 @@
   padding: 0;
   margin: 0;
   margin-top: 12px;
-  font: 400 18px Sen, sans-serif;
+  font:
+    400 18px Sen,
+    sans-serif;
   color: #6d6e76;
   white-space: pre-wrap;
 }
@@ -63,4 +69,18 @@
   display: flex;
   width: 18px;
   height: 18px;
+}
+
+.apartment-details-section-6 {
+  align-items: flex-end;
+  flex-shrink: 1;
+}
+.apartment-info-container-6 {
+  align-self: stretch;
+}
+.property-description-style-6 {
+  line-height: 28px;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
 }

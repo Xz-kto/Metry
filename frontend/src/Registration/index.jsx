@@ -27,19 +27,38 @@ function UserAccessPanel() {
 
         <div className="registration-form-container-3">
           <div className="hierarchical-text-container-3">
-            {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-            <Input disabled slotProps={{ root: { className: "flex-row-with-text-icon-3" }, input: { className: "transparent-input-style-3", placeholder: "Имя", type: "text" } }} />
+            <Input
+              disabled
+              slotProps={{
+                root: { className: "flex-row-with-text-icon-3" },
+                input: {
+                  className: "transparent-input-style-3",
+                  placeholder: "Имя",
+                  type: "text",
+                },
+              }}
+            />
           </div>
 
           <div className="hierarchical-text-container-3">
-            {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-            <Input disabled slotProps={{ root: { className: "flex-row-with-text-icon-3" }, input: { className: "transparent-input-style-3", placeholder: "Фамилия", type: "text" } }} />
+            <Input
+              disabled
+              slotProps={{
+                root: { className: "flex-row-with-text-icon-3" },
+                input: {
+                  className: "transparent-input-style-3",
+                  placeholder: "Фамилия",
+                  type: "text",
+                },
+              }}
+            />
           </div>
 
           <div className="hierarchical-text-container-3">
             <div className="select-with-options-styled-3">
               <LocalizationProvider dateAdapter={AdapterDayjs}>
-                <DatePicker disabled
+                <DatePicker
+                  disabled
                   value={date}
                   onChange={(newValue) => setDate(newValue)}
                   format="Дата рождения - DD.MM.YYYY"
@@ -56,7 +75,10 @@ function UserAccessPanel() {
                   renderInput={(params) => (
                     <div>
                       <input {...params} />
-                      <CalendarMonthIcon className="calendar-icon" style={{ color: "black", fontSize: "20px" }} />
+                      <CalendarMonthIcon
+                        className="calendar-icon"
+                        style={{ color: "black", fontSize: "20px" }}
+                      />
                     </div>
                   )}
                 />
@@ -65,17 +87,36 @@ function UserAccessPanel() {
           </div>
 
           <div className="hierarchical-text-container-3">
-            {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-            <Input disabled slotProps={{ root: { className: "flex-row-with-text-icon-3" }, input: { className: "transparent-input-style-3", placeholder: "Телефон", type: "text" } }} />
+            <Input
+              disabled
+              slotProps={{
+                root: { className: "flex-row-with-text-icon-3" },
+                input: {
+                  className: "transparent-input-style-3",
+                  placeholder: "Телефон",
+                  type: "text",
+                },
+              }}
+            />
           </div>
 
           <div className="hierarchical-text-container-3">
-            {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-            <Input disabled slotProps={{ root: { className: "flex-row-with-text-icon-3" }, input: { className: "transparent-input-style-3", placeholder: "Email", type: "text" } }} />
+            <Input
+              disabled
+              slotProps={{
+                root: { className: "flex-row-with-text-icon-3" },
+                input: {
+                  className: "transparent-input-style-3",
+                  placeholder: "Email",
+                  type: "text",
+                },
+              }}
+            />
           </div>
 
           <div className="password-input-wrapper-3">
-            <Input disabled
+            <Input
+              disabled
               slotProps={{
                 root: { className: "flex-row-with-text-icon-3" },
                 input: {
@@ -95,7 +136,8 @@ function UserAccessPanel() {
           </div>
 
           <div className="password-input-wrapper-3">
-            <Input disabled
+            <Input
+              disabled
               slotProps={{
                 root: { className: "flex-row-with-text-icon-3" },
                 input: {
@@ -114,7 +156,12 @@ function UserAccessPanel() {
             />
           </div>
 
-          <Button onClick={()=>alert("Авторизация на сервере пока недоступна.")} className="register-button-style-3">Зарегистрироваться</Button>
+          <Button
+            onClick={() => alert("Авторизация на сервере пока недоступна.")}
+            className="register-button-style-3"
+          >
+            Зарегистрироваться
+          </Button>
         </div>
       </div>
     </div>

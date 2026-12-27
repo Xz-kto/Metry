@@ -11,12 +11,13 @@ import HouseInfoSectionHouse from "../HouseInfoSectionHouse";
 import "./style.css";
 
 function RealEstateListingView() {
-  const [selectedType, setSelectedType] = useState("apartment"),[period,choose]=useState("month");
+  const [selectedType, setSelectedType] = useState("apartment"),
+    [period, choose] = useState("month");
 
   return (
     <div className="realty-form-container1-2">
       <div className="realty-form-container-2">
-        <NewListingSection period={period} choose={choose}/>
+        <NewListingSection period={period} choose={choose} />
         <RealEstateSection kind={selectedType} onSelectType={setSelectedType} />
         <AddressSection />
 
@@ -30,7 +31,7 @@ function RealEstateListingView() {
 
         <PhotoSelector />
         <RealEstateDescription />
-        <PublishSection kind={selectedType} period={period}/>
+        <PublishSection kind={selectedType} period={period} />
       </div>
     </div>
   );

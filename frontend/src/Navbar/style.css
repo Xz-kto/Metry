@@ -29,7 +29,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 28px Sen, sans-serif;
+  font:
+    700 28px Sen,
+    sans-serif;
   color: white;
   letter-spacing: -1px;
 }
@@ -45,7 +47,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 400 16px Inter, sans-serif;
+  font:
+    400 16px Inter,
+    sans-serif;
   color: white;
 }
 .svg-container {
@@ -69,7 +73,9 @@
   flex: 0 0 auto;
   width: 260px;
   height: 56px;
-  font: 700 18px Sen, sans-serif;
+  font:
+    700 18px Sen,
+    sans-serif;
   color: #232536;
   cursor: pointer;
   background: white;

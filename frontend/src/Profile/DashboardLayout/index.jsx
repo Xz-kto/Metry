@@ -1,4 +1,4 @@
-import {useParams} from "../../site"
+import { useParams } from "../../site";
 import { useState } from "react";
 import UserDashboard from "../UserDashboard";
 import MyListingsWidget from "../MyListingsWidget";
@@ -8,7 +8,9 @@ import CombinedRentalRequests from "../CombinedRentalRequests";
 import "./style.css";
 
 function DashboardLayout() {
-  const [selectedPage, setSelectedPage] = useState(useParams().get("tab")||"my_ads");
+  const [selectedPage, setSelectedPage] = useState(
+    useParams().get("tab") || "my_ads",
+  );
 
   return (
     <div className="user-profile-container-9">
@@ -18,7 +20,7 @@ function DashboardLayout() {
       />
 
       {selectedPage === "my_ads" && <MyListingsWidget />}
-      
+
       {selectedPage === "favorites" && <FavoriteSelectionView />}
 
       {selectedPage === "bookings" && <ReservationBlockRenderer />}

@@ -1,24 +1,26 @@
 .booking-card-container-10 {
-    padding-top: 128px;
-    padding-bottom: 128px;
-    align-self: center;
+  padding-top: 128px;
+  padding-bottom: 128px;
+  align-self: center;
 }
 .main-heading-style-10 {
-    padding: 0;
-    margin: 0;
-    font: 700 48px Sen, sans-serif;
-    color: #232536;
-    letter-spacing: -2px;
-    width: 1026px;
+  padding: 0;
+  margin: 0;
+  font:
+    700 48px Sen,
+    sans-serif;
+  color: #232536;
+  letter-spacing: -2px;
+  width: 1026px;
 }
 .single-booking-block-10 {
-    margin-top: 64px;
+  margin-top: 64px;
 }
 .property-card4-10 {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: flex-start;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
 }
 .property-card1-10 {
   box-sizing: border-box;
@@ -49,14 +51,18 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 400 20px Sen, sans-serif;
+  font:
+    400 20px Sen,
+    sans-serif;
   color: #592ea9;
 }
 .rental-price-heading-10 {
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
@@ -64,20 +70,22 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 400 18px/28px Sen, sans-serif;
+  font:
+    400 18px/28px Sen,
+    sans-serif;
   color: #6d6e76;
   text-align: left;
 }
 .details-owner-wrapper-10 {
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: row;
-    align-items: stretch;
-    justify-content: flex-start;
-    width: 100%;
-    padding-right: 26px;
-    padding-left: 26px;
-    margin-top: 64px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  padding-right: 26px;
+  padding-left: 26px;
+  margin-top: 64px;
 }
 .details-section-10 {
   width: 45.25%;
@@ -88,12 +96,14 @@
   width: 43.63%;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
 .reservation-section-10 {
-    margin-top: 16px;
+  margin-top: 16px;
 }
 .reservation-card-10 {
   box-sizing: border-box;
@@ -115,7 +125,9 @@
   padding: 0;
   margin: 0;
   margin-left: 10px;
-  font: 700 24px Sen, sans-serif;
+  font:
+    700 24px Sen,
+    sans-serif;
   color: #161722;
   white-space: pre-wrap;
   opacity: 0.78;
@@ -128,7 +140,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
   padding-top: 16px;

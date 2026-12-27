@@ -1,7 +1,8 @@
-import {useTrips} from "../../site"
+import { useTrips } from "../../reservations";
 import "./style.css";
 
-function ReservationBlockRenderer() {const bookings=useTrips().filter(t=>t.status==="одобрен")
+function ReservationBlockRenderer() {
+  const bookings = useTrips().filter((t) => t.status === "одобрен");
   return (
     <div className="booking-card-container-10">
       <p className="main-heading-style-10">Бронирования</p>
@@ -19,8 +20,12 @@ function ReservationBlockRenderer() {const bookings=useTrips().filter(t=>t.statu
                 />
               </div>
               <div className="property-card3-10">
-                <p className="purple-heading-10">{booking.propertyInfo.description1}</p>
-                <p className="rental-price-heading-10">{booking.propertyInfo.description2}</p>
+                <p className="purple-heading-10">
+                  {booking.propertyInfo.description1}
+                </p>
+                <p className="rental-price-heading-10">
+                  {booking.propertyInfo.description2}
+                </p>
                 <p className="location-description-text-style-10">
                   {booking.propertyInfo.description3}
                 </p>

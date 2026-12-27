@@ -10,3 +10,26 @@
   padding-top: 64px;
   padding-bottom: 128px;
 }
+
+.realty-form-container-2 {
+  width: min(854px, 100%);
+  box-sizing: border-box;
+}
+.realty-form-container-2 .floor-info-container-2 {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.realty-form-container-2 .floor-counter-container-2 {
+  padding-left: 0;
+}
+@media (max-width: 800px) {
+  .realty-form-container-2 .photo-upload-container-2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 18px;
+    height: auto;
+  }
+  .realty-form-container-2 .floor-counter-container-2 {
+    gap: 10px;
+  }
+}

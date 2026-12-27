@@ -10,7 +10,9 @@
   align-self: center;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
@@ -57,7 +59,9 @@
 .rental-price-heading {
   padding: 0;
   margin: 0;
-  font: 700 24px Sen, sans-serif;
+  font:
+    700 24px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -1px;
 }
@@ -68,6 +72,8 @@
 .property-listing-card {
   padding: 0;
   margin: 0;
-  font: 400 14px Inter, sans-serif;
+  font:
+    400 14px Inter,
+    sans-serif;
   color: #6d6e76;
 }

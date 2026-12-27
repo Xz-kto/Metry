@@ -11,7 +11,9 @@ function PhotoSelector() {
 
   const handleFileChange = (event) => {
     const files = event.target.files;
-    event.target.nextElementSibling.textContent=files.length?"Выбрано: "+files.length:"Выберите фотографии";
+    event.target.nextElementSibling.textContent = files.length
+      ? "Выбрано: " + files.length
+      : "Выберите фотографии";
   };
 
   return (
@@ -31,7 +33,9 @@ function PhotoSelector() {
         <Button className="photo-upload-button-2" onClick={handleButtonClick}>
           Выберите фотографии
         </Button>
-        <p className="select-dropdown-style-2">Первая фотография станет обложкой</p>
+        <p className="select-dropdown-style-2">
+          Первая фотография станет обложкой
+        </p>
       </div>
     </div>
   );

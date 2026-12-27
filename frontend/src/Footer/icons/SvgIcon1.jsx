@@ -1,7 +1,13 @@
 function SvgIcon1({ className }) {
   return (
     <div className={className}>
-      <svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" x="0" y="0">
+      <svg
+        fill="none"
+        viewBox="0 0 16 16"
+        xmlns="http://www.w3.org/2000/svg"
+        x="0"
+        y="0"
+      >
         <defs>
           <clipPath id="clip1_533_2153" xmlns="http://www.w3.org/2000/svg">
             <rect height="16" width="16" fill="white" rx="5" x="0" y="0" />

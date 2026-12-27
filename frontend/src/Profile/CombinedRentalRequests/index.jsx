@@ -1,4 +1,4 @@
-import {useTrips,decide} from "../../site"
+import { useTrips, decide } from "../../reservations";
 import { useState } from "react";
 import { Button } from "@mui/base";
 import { Link } from "react-router-dom";
@@ -9,7 +9,7 @@ function CombinedRentalRequests({ requests, listings }) {
 
   const toggleDetails = (index) => {
     setExpandedIndexes((prev) =>
-      prev.includes(index) ? prev.filter((i) => i !== index) : [...prev, index]
+      prev.includes(index) ? prev.filter((i) => i !== index) : [...prev, index],
     );
   };
 
@@ -20,14 +20,17 @@ function CombinedRentalRequests({ requests, listings }) {
     <div className="booking-card-container-11">
       <p className="main-heading-style-11">Запросы на аренду</p>
 
-      {(hasRequests || hasListings) ? (
+      {hasRequests || hasListings ? (
         <>
           {/* Блок 1 — Запросы */}
           {hasRequests &&
             requests.map((request, index) => {
               const isExpanded = expandedIndexes.includes(index);
               return (
-                <div key={`request-${index}`} className="single-booking-block-11">
+                <div
+                  key={`request-${index}`}
+                  className="single-booking-block-11"
+                >
                   {/* Недвижимость */}
                   <div className="property-card4-11">
                     <div className="property-card1-11">
@@ -45,8 +48,12 @@ function CombinedRentalRequests({ requests, listings }) {
                       >
                         {isExpanded ? "Свернуть" : "Подробнее"}
                       </p>
-                      <p className="purple-heading-11">{request.propertyInfo.description1}</p>
-                      <p className="rental-price-heading-11">{request.propertyInfo.description2}</p>
+                      <p className="purple-heading-11">
+                        {request.propertyInfo.description1}
+                      </p>
+                      <p className="rental-price-heading-11">
+                        {request.propertyInfo.description2}
+                      </p>
                       <p className="location-description-text-style-11">
                         {request.propertyInfo.description3}
                       </p>
@@ -62,7 +69,11 @@ function CombinedRentalRequests({ requests, listings }) {
                         <div className="vertical-margin-top-12">
                           {request.passportInfo.map((item) => (
                             <div key={item.id}>
-                              <img src={item.image} className="image-container-12" alt="" />
+                              <img
+                                src={item.image}
+                                className="image-container-12"
+                                alt=""
+                              />
                             </div>
                           ))}
                         </div>
@@ -73,21 +84,40 @@ function CombinedRentalRequests({ requests, listings }) {
                         <div className="details-section-11">
                           <p className="detail-title-bold-11">Детали</p>
                           <div className="reservation-section-11">
-                            {request.imageReservationBlockDataList.map((item) => (
-                              <div key={item.id} className="reservation-card-11">
-                                <img alt="" className="image-text-pair-11" src={item.imgContent} />
-                                <p className="reservation-details-and-user-name-style-11">
-                                  {item.reservationDetails}
-                                </p>
-                              </div>
-                            ))}
+                            {request.imageReservationBlockDataList.map(
+                              (item) => (
+                                <div
+                                  key={item.id}
+                                  className="reservation-card-11"
+                                >
+                                  <img
+                                    alt=""
+                                    className="image-text-pair-11"
+                                    src={item.imgContent}
+                                  />
+                                  <p className="reservation-details-and-user-name-style-11">
+                                    {item.reservationDetails}
+                                  </p>
+                                </div>
+                              ),
+                            )}
                           </div>
                         </div>
 
                         <div className="rental-conditions-section-12">
                           <div className="vertical-button-group-12">
-                            <Button onClick={()=>decide(request.i,"approved")} className="approval-button-12">Одобрить</Button>
-                            <Button onClick={()=>decide(request.i,"declined")} className="approval-button1-12">Отказать</Button>
+                            <Button
+                              onClick={() => decide(request.i, "approved")}
+                              className="approval-button-12"
+                            >
+                              Одобрить
+                            </Button>
+                            <Button
+                              onClick={() => decide(request.i, "declined")}
+                              className="approval-button1-12"
+                            >
+                              Отказать
+                            </Button>
                           </div>
                           <div className="rental-comment-section-12">
                             <textarea
@@ -118,21 +148,41 @@ function CombinedRentalRequests({ requests, listings }) {
                   <div className="property-card3-11">
                     <p className="purple-heading-11">{listing.title}</p>
                     <p className="rental-price-heading-11">{listing.price}</p>
-                    <p className="location-description-text-style-11">{listing.description}</p>
+                    <p className="location-description-text-style-11">
+                      {listing.description}
+                    </p>
                     <div className="status-info-bar-13">
                       <p className="status-label-13">Статус:</p>
-                      <p className="approval-status-text-style-13">{listing.status}</p>
+                      <p className="approval-status-text-style-13">
+                        {listing.status}
+                      </p>
                     </div>
                   </div>
                 </div>
 
                 <div className="details-owner-wrapper-11">
                   <div className="details-section-11">
-                    <p className="owner-comment-text-style1-13">Комментарий владельца</p>
-                    <p className="owner-comment-text-style-13">{listing.ownerComment}</p>{["на рассмотрении","одобрен"].includes(listing.status)&&<Button className="approval-button1-12" onClick={()=>decide(listing.i,"cancelled")}>Отменить</Button>}
+                    <p className="owner-comment-text-style1-13">
+                      Комментарий владельца
+                    </p>
+                    <p className="owner-comment-text-style-13">
+                      {listing.ownerComment}
+                    </p>
+                    {["на рассмотрении", "одобрен"].includes(
+                      listing.status,
+                    ) && (
+                      <Button
+                        className="approval-button1-12"
+                        onClick={() => decide(listing.i, "cancelled")}
+                      >
+                        Отменить
+                      </Button>
+                    )}
                   </div>
                   {listing.status === "одобрен" && (
-                    <Link to={"/Contract?id="+listing.id+"&trip="+listing.i}>
+                    <Link
+                      to={"/Contract?id=" + listing.id + "&trip=" + listing.i}
+                    >
                       <Button className="approval-button-12">
                         Перейти к оформлению договора
                       </Button>
@@ -149,7 +199,9 @@ function CombinedRentalRequests({ requests, listings }) {
   );
 }
 
-function App() {const listings=useTrips(),requests=listings.filter(t=>t.status==="на рассмотрении")
+function App() {
+  const listings = useTrips(),
+    requests = listings.filter((t) => t.status === "на рассмотрении");
   return <CombinedRentalRequests requests={requests} listings={listings} />;
 }
 

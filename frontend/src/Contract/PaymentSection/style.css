@@ -1,19 +1,3 @@
-.payment-methods-container-5 {
-  box-sizing: border-box;
-  width: 100%;
-  margin-top: 64px;
-}
-.confirmation-payment-section-5 {
-  box-sizing: border-box;
-  width: 100%;
-}
-.confirmation-title-5 {
-  padding: 0;
-  margin: 0;
-  font: 700 36px Sen, sans-serif;
-  color: #232536;
-  letter-spacing: -2px;
-}
 .cost-periods-container-5 {
   box-sizing: border-box;
   display: flex;
@@ -32,7 +16,9 @@
   align-self: stretch;
   padding: 0;
   margin: 0;
-  font: 700 24px/28px Sen, sans-serif;
+  font:
+    700 24px/28px Sen,
+    sans-serif;
   color: #232536;
   text-align: center;
 }
@@ -42,7 +28,9 @@
   width: 768px;
   height: 64px;
   margin-top: 64px;
-  font: 700 24px Sen, sans-serif;
+  font:
+    700 24px Sen,
+    sans-serif;
   color: #232536;
   cursor: pointer;
   background: #ffd050;

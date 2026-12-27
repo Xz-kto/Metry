@@ -1,9 +1,9 @@
 {
   "name": "react-app",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "npm run build && npm run preview",
+    "build": "node build.mjs",
+    "preview": "python -m http.server --bind 127.0.0.1 --directory .."
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -14,12 +14,10 @@
     "@mui/system": "^7.1.0",
     "@mui/x-date-pickers": "^8.3.0",
     "@vitejs/plugin-react": "^4.2.1",
-    "date-fns": "^4.1.0",
     "dayjs": "^1.11.13",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^7.6.0",
-    "swiper": "^11.2.6",
     "vite": "^5.0.8"
   },
   "browserslist": {

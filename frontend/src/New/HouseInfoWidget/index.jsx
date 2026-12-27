@@ -4,19 +4,35 @@ import "./style.css";
 
 function HouseInfoWidget() {
   const [parkType, setParkType] = useState("");
-  
+
   return (
     <div className="real-estate-type-selector-2">
       <p className="announcement-title-text-style-2">О доме</p>
       <div className="vertical-centered-container-2">
         <div className="auto-flex-container-2">
-          {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-          <Input slotProps={{ root: { className: "input-container-2" }, input: { className: "transparent-input-style-2", placeholder: "Год постройки", type: "text" } }} />
+          <Input
+            slotProps={{
+              root: { className: "input-container-2" },
+              input: {
+                className: "transparent-input-style-2",
+                placeholder: "Год постройки",
+                type: "text",
+              },
+            }}
+          />
         </div>
-        
+
         <div className="auto-flex-container-2">
-          {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-          <Input slotProps={{ root: { className: "input-container-2" }, input: { className: "transparent-input-style-2", placeholder: "Высота потолков, м", type: "text" } }} />
+          <Input
+            slotProps={{
+              root: { className: "input-container-2" },
+              input: {
+                className: "transparent-input-style-2",
+                placeholder: "Высота потолков, м",
+                type: "text",
+              },
+            }}
+          />
         </div>
 
         <div className="auto-flex-container-2">
@@ -57,9 +73,15 @@ function HouseInfoWidget() {
             }}
             renderValue={() => (
               <>
-                <p className="transparent-input-style-2">{parkType || "Тип парковки"}</p>
+                <p className="transparent-input-style-2">
+                  {parkType || "Тип парковки"}
+                </p>
                 <div className="flex-option-dropdown-2">
-                  <svg fill="none" viewBox="0 0 12 8" xmlns="http://www.w3.org/2000/svg">
+                  <svg
+                    fill="none"
+                    viewBox="0 0 12 8"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
                     <path
                       d="M2,2l4,4l4,-4"
                       stroke="black"

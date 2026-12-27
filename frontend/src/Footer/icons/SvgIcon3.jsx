@@ -1,10 +1,23 @@
 function SvgIcon3({ className }) {
   return (
     <div className={className}>
-      <svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" x="0" y="0">
+      <svg
+        fill="none"
+        viewBox="0 0 16 16"
+        xmlns="http://www.w3.org/2000/svg"
+        x="0"
+        y="0"
+      >
         <defs>
           <clipPath id="clip3_533_2153" xmlns="http://www.w3.org/2000/svg">
-            <rect height="16" width="16" fill="white" rx="5" x="-0.004000000000132786" y="0" />
+            <rect
+              height="16"
+              width="16"
+              fill="white"
+              rx="5"
+              x="-0.004000000000132786"
+              y="0"
+            />
           </clipPath>
         </defs>
         <g id="Instagram / Negative" xmlns="http://www.w3.org/2000/svg">
@@ -20,7 +33,11 @@ function SvgIcon3({ className }) {
                 d="M7.996,3.89c-2.26,0 -4.11,1.84 -4.11,4.11c0,2.27 1.85,4.11 4.11,4.11c2.27,0 4.11,-1.84 4.11,-4.11c0,-2.27 -1.84,-4.11 -4.11,-4.11zM7.996,10.67c-1.47,0 -2.66,-1.2 -2.66,-2.67c0,-1.47 1.19,-2.67 2.66,-2.67c1.48,0 2.67,1.2 2.67,2.67c0,1.47 -1.19,2.67 -2.67,2.67z"
                 fill="currentColor"
               />
-              <path id="Vector_5" d="M13.236,3.73c0,0.53 -0.44,0.96 -0.96,0.96c-0.54,0 -0.96,-0.43 -0.96,-0.96c0,-0.53 0.43,-0.96 0.96,-0.96c0.52,0 0.96,0.43 0.96,0.96z" fill="currentColor" />
+              <path
+                id="Vector_5"
+                d="M13.236,3.73c0,0.53 -0.44,0.96 -0.96,0.96c-0.54,0 -0.96,-0.43 -0.96,-0.96c0,-0.53 0.43,-0.96 0.96,-0.96c0.52,0 0.96,0.43 0.96,0.96z"
+                fill="currentColor"
+              />
             </g>
           </g>
         </g>

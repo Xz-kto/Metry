@@ -23,12 +23,22 @@ function UserAccessPanel() {
         <div className="login-form-container-4">
           <div className="password-section-4">
             <div className="text-wrapper-4">
-              {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-              <Input disabled slotProps={{ root: { className: "flex-row-container-4" }, input: { className: "transparent-input-style-4", placeholder: "Email", type: "text" } }} />
+              <Input
+                disabled
+                slotProps={{
+                  root: { className: "flex-row-container-4" },
+                  input: {
+                    className: "transparent-input-style-4",
+                    placeholder: "Email",
+                    type: "text",
+                  },
+                }}
+              />
             </div>
 
             <div className="password-input-wrapper-4">
-              <Input disabled
+              <Input
+                disabled
                 slotProps={{
                   root: { className: "flex-row-container-password-4" },
                   input: {
@@ -48,8 +58,12 @@ function UserAccessPanel() {
             </div>
           </div>
 
-          {/* Button Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-          <Button onClick={()=>alert("Авторизация на сервере пока недоступна.")} className="login-button-4">Войти</Button>
+          <Button
+            onClick={() => alert("Авторизация на сервере пока недоступна.")}
+            className="login-button-4"
+          >
+            Войти
+          </Button>
         </div>
       </div>
     </div>

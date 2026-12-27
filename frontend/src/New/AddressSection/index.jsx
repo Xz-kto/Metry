@@ -34,12 +34,12 @@ function AddressSection() {
           }}
           slots={{
             root: forwardRef((props, ref) => {
-                const { className, ownerState, ...rest } = props;
-                return (
-                  <div {...rest} ref={ref} className="info-panel-2">
-                    {props.children}
-                  </div>
-                );
+              const { className, ownerState, ...rest } = props;
+              return (
+                <div {...rest} ref={ref} className="info-panel-2">
+                  {props.children}
+                </div>
+              );
             }),
           }}
           renderValue={() => (
@@ -54,10 +54,18 @@ function AddressSection() {
           <Option value="Санкт-Петербург">Санкт-Петербург</Option>
         </Select>
       </div>
-      
+
       <div className="vertical-spacing-container-2">
-        {/* Input Component starts here. We've generated code using MUI Base. See other options in "Component library" dropdown in Settings */}
-        <Input slotProps={{ root: { className: "input-container-2" }, input: { className: "transparent-input-style-2", placeholder: "Улица", type: "text" } }} />
+        <Input
+          slotProps={{
+            root: { className: "input-container-2" },
+            input: {
+              className: "transparent-input-style-2",
+              placeholder: "Улица",
+              type: "text",
+            },
+          }}
+        />
       </div>
 
       <div className="district-selector-container-2">
@@ -100,8 +108,17 @@ function AddressSection() {
             <>
               <p className="transparent-input-style-2">{district || "Район"}</p>
               <div className="district-selector-icon-wrapper-2">
-                <svg fill="none" viewBox="0 0 12 8" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M2,2l4,4l4,-4" stroke="black" strokeLinecap="square" strokeWidth="2" />
+                <svg
+                  fill="none"
+                  viewBox="0 0 12 8"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M2,2l4,4l4,-4"
+                    stroke="black"
+                    strokeLinecap="square"
+                    strokeWidth="2"
+                  />
                 </svg>
               </div>
             </>

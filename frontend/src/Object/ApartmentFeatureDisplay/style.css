@@ -16,7 +16,9 @@
   padding: 0;
   margin: 0;
   margin-left: 12px;
-  font: 700 24px Sen, sans-serif;
+  font:
+    700 24px Sen,
+    sans-serif;
   color: #161722;
   white-space: pre-wrap;
   opacity: 0.78;

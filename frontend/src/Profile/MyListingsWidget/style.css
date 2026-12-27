@@ -20,7 +20,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 48px Sen, sans-serif;
+  font:
+    700 48px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
@@ -63,7 +65,9 @@
   padding-right: 10px;
   padding-left: 10px;
   margin: 0;
-  font: 400 22px Sen, sans-serif;
+  font:
+    400 22px Sen,
+    sans-serif;
   color: #232536;
 }
 .apartment-details-heading-9 {
@@ -71,14 +75,18 @@
   padding: 0;
   margin: 0;
   margin-top: 6px;
-  font: 400 20px Sen, sans-serif;
+  font:
+    400 20px Sen,
+    sans-serif;
   color: #592ea9;
 }
 .highlighted-text-9 {
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
@@ -86,7 +94,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 400 18px/28px Sen, sans-serif;
+  font:
+    400 18px/28px Sen,
+    sans-serif;
   color: #6d6e76;
   text-align: left;
 }
@@ -95,7 +105,9 @@
   flex: 0 0 auto;
   padding: 0;
   margin: 0;
-  font: 700 36px Sen, sans-serif;
+  font:
+    700 36px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
   padding-top: 16px;

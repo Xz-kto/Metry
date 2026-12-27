@@ -15,7 +15,9 @@
 .rental-request-heading-text-style-8 {
   padding: 0;
   margin: 0;
-  font: 700 48px Sen, sans-serif;
+  font:
+    700 48px Sen,
+    sans-serif;
   color: #232536;
   letter-spacing: -2px;
 }
