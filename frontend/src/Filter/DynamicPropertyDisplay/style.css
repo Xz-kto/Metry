@@ -34,17 +34,17 @@
 }
 .apartment-card-container-6 {
   box-sizing: border-box;
-  display: flex;
-  flex: 0 0 auto;
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-start;
+  display: grid;
+  grid-template-columns: min(43%, 490px) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
 }
 .apartment-card-image-6 {
   box-sizing: border-box;
   display: block;
-  width: 490px;
-  height: 318px;
+  width: 100%;
+  aspect-ratio: 490 / 318;
+  height: auto;
   border: none;
   border-radius: 5px;
   object-fit: cover;
@@ -56,7 +56,8 @@
   align-self: flex-start;
   justify-content: flex-start;
   padding-top: 8px;
-  margin-left: 32px;
+  min-width: 0;
+  overflow-wrap: anywhere;
   width: 100%;
   height: 100%;
 }
@@ -83,4 +84,8 @@
   text-align: left;
   width: 100%;
   box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .apartment-card-container-6 { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }

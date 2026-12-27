@@ -184,7 +184,7 @@ summary,
   }
   #root
     :is(
-      .apartment-card-container-6,
+
       .location-description-container-7,
       .featured-items-container-6,
       .navigation-links-container-9,
@@ -223,7 +223,7 @@ summary,
   #root .property-listing-card-7 {
     height: auto;
   }
-  #root .apartment-card-image-6,
+
   #root .cover-image-container-7 {
     height: auto;
     aspect-ratio: 1.5;
